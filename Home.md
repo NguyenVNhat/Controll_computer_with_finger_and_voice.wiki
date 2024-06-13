@@ -1,0 +1,1 @@
+Welcome to the Controll_computer_with_finger_and_voice wiki!
